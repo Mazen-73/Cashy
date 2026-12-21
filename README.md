@@ -61,11 +61,10 @@ Built in Kotlin with lightweight background work and tested storage queries for 
 
 <img src="images/header_support.png" alt="Support the Project" height="56">
 
-If you find Cashy useful, please consider starring the repository. Bug reports and feature ideas are welcome through the [issues](https://github.com/Mazen-73/Cashy/issues) page.
+If you find Cashy useful, please consider starring the repository.
 
-<a href="https://github.com/Mazen-73/Cashy/stargazers">
-  <img src="https://m3-markdown-badges.vercel.app/stars/4/1/Mazen-73/Cashy" alt="GitHub Stars">
-</a>
+Found a bug or have an idea for a feature? I'd love to hear from you. Get in touch by email at
+<a href="mailto:mazen.73.contact@gmail.com">mazen.73.contact@gmail.com</a>.
 
 ---
 
