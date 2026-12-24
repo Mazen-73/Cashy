@@ -3,7 +3,7 @@ package com.mazen.cashy
 object CashyConfig {
     const val APP_NAME = "Cashy"
     const val BUILD_LANGUAGE = "Kotlin"
-    const val VERSION = "5.0.2"
+    const val VERSION = "8.1.0"
 }
 
 data class TransactionModel(
