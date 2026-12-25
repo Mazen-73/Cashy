@@ -42,10 +42,28 @@ Cashy is a native Android application for tracking personal expenses without fri
 
 <img src="images/header_screenshots.png" alt="Screenshots" height="56">
 
-| Home | History | Analytics | Settings |
-| :---: | :---: | :---: | :---: |
-| <img src="images/1.png" width="200" alt="Home screen"> | <img src="images/2.png" width="200" alt="History screen"> | <img src="images/3.png" width="200" alt="Analytics screen"> | <img src="images/4.png" width="200" alt="Settings screen"> |
-
+<table align="center">
+  <tr>
+    <th>Home</th>
+    <th>Analytics</th>
+    <th>History</th>
+  </tr>
+  <tr>
+    <td><img src="images/cashy_1.png" width="260" alt="Home screen"></td>
+    <td><img src="images/cashy_2.png" width="260" alt="Analytics screen"></td>
+    <td><img src="images/cashy_3.png" width="260" alt="History screen"></td>
+  </tr>
+  <tr>
+    <th>Categories</th>
+    <th>PIN Lock</th>
+    <th>Settings</th>
+  </tr>
+  <tr>
+    <td><img src="images/cashy_4.png" width="260" alt="Categories screen"></td>
+    <td><img src="images/cashy_5.png" width="260" alt="PIN lock screen"></td>
+    <td><img src="images/cashy_6.png" width="260" alt="Settings screen"></td>
+  </tr>
+</table>
 <img src="images/header_tech.png" alt="Technical Overview" height="56">
 
 Built in Kotlin with lightweight background work and tested storage queries for reliability and battery life.
